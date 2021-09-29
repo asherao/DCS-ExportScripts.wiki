@@ -10,7 +10,7 @@ ID | Description  | Status | Output e.g.
 3013 | Ammo Counter 3 | Working | 30x2<br />1234
 3014 | Ammo Counter 4 | Working | 12,7x5<br />1234
 3015 | Ammo Counter 5 | Working | 12,7x4<br />1234
-30210 | ARC-15 Pilot | Working | ARC CH2<br />170.0
+3020 | ARC-15 Pilot | Working | ARC CH2<br />170.0
 3021 | ARC-15 Copilot | Working | ARC CH1<br />150.0
 3022 | Flare Count Number | Working | 35
 3023 | Chaff Count Number | Working | 54
