@@ -1,4 +1,4 @@
-## Streamdeck IDs
+## Stream Deck IDs
 ---
 ID | Description  | Status | Output e.g.
 ------------ | ------------- | ------------- | -------------
