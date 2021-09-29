@@ -1,7 +1,7 @@
 ## Stream Deck IDs
 ---
 ID | Description  | Status | Output e.g.
------------- | ------------- | ------------- | -------------
+------- | -------- | -------- | --------
 3000 | DISS Angle Readout | Working | 123
 3001 | DISS Distance Readout | Working | 123.4
 3002 | DISS Deviation Readout| Working | 123.4
