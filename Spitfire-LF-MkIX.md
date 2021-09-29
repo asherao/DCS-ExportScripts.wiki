@@ -1,4 +1,5 @@
-Streamdeck IDs
+## Streamdeck IDs
+---
 ID | Description  | Status | Output e.g.
 ------------ | ------------- | ------------- | -------------
 2000 | Radio Freq | Working | XXX
@@ -29,7 +30,7 @@ ID | Description  | Status | Output e.g.
 3009 | Best Climb Power Tile | Working | XXX
 3010 | Gun Sight Solution Tile | Working | XXX
 
-## Spitfire Media
+## Media
 ---
    ![2021-09-28 03_04_23-Stream Deck](https://user-images.githubusercontent.com/15984377/134961372-176c7606-8588-4948-9929-0ea3c69eee6d.jpg)
 
