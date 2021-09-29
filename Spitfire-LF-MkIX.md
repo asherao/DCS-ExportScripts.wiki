@@ -18,7 +18,7 @@ ID | Description  | Status | Output e.g.
 2013 | Gun Wingspan | Working | Gun<br />Wingspan<br />32 ft
 2014 | Gun Range | Working | Gun<br />Range<br />190 ft
 2015 | Optimal Target Aircraft Wingspan | Working | Optimal<br />Target<br />BF109
------------- | ------------- | ------------- | -------------
+------- | -------- | -------- | --------
 3000 | RPM and Boost Tile | In Progress | Eng<br />RPM 3512<br />Boost 0
 3001 | Compass and Directional Gyro Tile | Working | Comp 123<br />Gyro 321
 3002 | Oxygen Tile | Working | Oxy PLT<br />Flow 5k ft<br />Amt.78
