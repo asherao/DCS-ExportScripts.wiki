@@ -2,33 +2,33 @@
 ---
 ID | Description  | Status | Output e.g.
 ------------ | ------------- | ------------- | -------------
-2000 | Radio Freq | Working | XXX
-2001 | radio channel | Working | XXX
-2002 | None | N/A | XXX
-2003 | compass | Working | XXX
-2004 | directional gyro| Working | XXX
-2005 | Oxygen Flow Rate Pilot | Working | XXX
-2006 | (is) Oxygen Flow Rate Pilot Emergency | Working | XXX
-2007 | oxygen supply level | Working | XXX
-2008 | (is) oxygen supply level red zone | Working | XXX
-2009 | (is) either oxygen in emergency mode | Working | XXX
-2010 | Altimeter Altitude | Working | XXX
-2011 | Altimeter Pressure setting | Working | XXX
-2012 | Efficient Climb Airspeed | Working | XXX
-2013 | Gun Wingspan | Working | XXX
-2014 | Gun Range | Working | XXX
-2015 | Optimal Target Aircraft Wingspan | Working | XXX
-3000 | RPM and Boost Tile | Working | XXX
-3001 | Compass and Directional Gyro Tile | Working | XXX
-3002 | Oxygen Tile | Working | XXX
-3003 | Channel and Freq Tile | Working | XXX
-3004 | Altimeter Tile | Working | XXX
-3005 | Best Takeoff Power Tile | Working | XXX
-3006 | Best Combat Power Tile | Working | XXX
-3007 | Best Nominal Power Tile | Working | XXX
-3008 | Best Cruising Power Tile | Working | XXX
-3009 | Best Climb Power Tile | Working | XXX
-3010 | Gun Sight Solution Tile | Working | XXX
+2000 | Radio Freq | Working | 123.456
+2001 | Radio Channel | Working | A
+2002 | None | N/A | N/A
+2003 | Compass | Working | 280
+2004 | Directional Gyro| Working | 105
+2005 | Oxygen Flow Rate Pilot | Working | 15
+2006 | (is) Oxygen Flow Rate Pilot Emergency | Working | 1 or 0 (1 is emergency)
+2007 | oxygen supply level | Working | 98
+2008 | (is) oxygen supply level red zone | Working | 1 or 0 (1 is red zone)
+2009 | (is) oxygen flow or supply in emergency mode | Working | 1 or 0 (1 is emergency)
+2010 | Altimeter Altitude | Working | Altitude<br />123ft
+2011 | Altimeter Pressure setting | Working | Pressure<br />1234 mbar
+2012 | Efficient Climb Airspeed | Working | Efficient<br />Climb<br />185 mph
+2013 | Gun Wingspan | Working | Gun<br />Wingspan<br />32 ft
+2014 | Gun Range | Working | Gun<br />Range<br />190 ft
+2015 | Optimal Target Aircraft Wingspan | Working | Optimal<br />Target<br />BF109
+3000 | RPM and Boost Tile | In Progress | Eng<br />RPM 3512<br />Boost 0
+3001 | Compass and Directional Gyro Tile | Working | Comp 123<br />Gyro 321
+3002 | Oxygen Tile | Working | Oxy PLT<br />Flow 5k ft<br />Amt.78
+3003 | Channel and Freq Tile | Working | Radio C<br />123.310
+3004 | Altimeter Tile | Working | Altitude<br />810 ft<br />1056 mbar
+3005 | Best Takeoff Power Tile | Working | Takeoff 5<br />RPM 3000<br />Boost 12<br />Alt 305
+3006 | Best Combat Power Tile | Working | Combat 5<br />RPM 3000<br />Boost 18<br />Alt 5.5/16.2
+3007 | Best Nominal Power Tile | Working | Nominal 60<br />RPM 2850<br />Boost 12<br />Alt 9/19
+3008 | Best Cruising Power Tile | Working | Cruse <br />RPM 2650<br />Boost 7<br />Alt 12/20.7
+3009 | Best Climb Power Tile | Working | Climb <br />RPM 2650<br />Boost 7<br />185 mph
+3010 | Gun Sight Solution Tile | Working | Gun Sight<br />Rng 123 ft<br />Base 32 ft<br />BF109
 
 ## Media
 ---
