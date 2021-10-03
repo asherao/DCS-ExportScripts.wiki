@@ -15,9 +15,35 @@ ID | Description  | Status | Output e.g.
 3010 | Gun Sight Range | Working | 312
 3011 | Gun Sight Span | Working | 45
 3012 | Gun Sight Optimal Target | Working | Optimal<br />Target<br />BF109
+3013 | Fuel Inner Tank Left | Working | 15
+3014 | Fuel Inner Tank Right | Working | 16
+3015 | Fuel Inner Tank Total | Working | 31
+3016 | Fuel Center No10 Tank Left | Working | 4
+3017 | Fuel Center No12 Tank Right | Working | 5
+3018 | Fuel Center Total | Working | 9
+3019 | Fuel Outer Tank Left | Working | 25
+3020 | Fuel Outer Tank Right | Working | 26
+3021 | Fuel Outer Tank Total | Working | 51
+3022 | Fuel Total | Working | 150
+3023 | R1155 Receiver Freq | Working | 5.123
+3024 | T1154 Transmitter Freq | Working | 9.456
+3025 | Pilot Radio Freq | Working | 123.450
+3026 | Pilot Radio Button | Working | A
 ----- | ----- | ----- | -----
 4000 | Engine Instruments Left Tile 1 | Working | ENG L<br />RPM 1234<br />Boost 14
 4001 | Engine Instruments Left Tile 2 | Working| Oil T 89<br />Oil P 75<br />Rad T 99
 4002 | Engine Instruments Right Tile 1 | Working| ENG R<br />RPM 1234<br />Boost 14
 4003 | Engine Instruments Right Tile 2 | Working| Oil T 89<br />Oil P 75<br />Rad T 99
 4004 | Gun Sight Solution Tile | Working | Gun Sight<br />Rng 321 YA<br />Base 32 ft<br />BF109
+4005 | Fuel Inner Tanks Tile | Working | Fuel Inner<br />PORT 15<br />STBD 16<br />Total 31
+4006 | Fuel Center Tanks Tile | Working | Fuel Center<br />No10 4<br />No12 5<br />Total 9
+4007 | Fuel Outer Tanks Tile | Working | Fuel Outer<br />Port 25<br />STBD 26<br />Total 51
+4008 | Fuel Total Tanks Tile | Working | Fuel Tot 150<br />Inner 100<br />Center 10<br />Outer 40
+4009 | Pilot Radio Tile | Working | Radio A<br />123.450
+4010 | T1154 Radio Blue Tile 1 | Working | Blue Radio<br />A 9.255<br />B 8.000<br />C 7.710
+4011 | T1154 Radio Blue Tile 2 | Working | D 6.805<br />E 5.595<br />F 5.850<br />G 5.700
+4012 | T1154 Radio Red Tile 1 | Working | Red Radio<br />J 5.250<br />K 5.000<br />L 4.750
+4013 | T1154 Radio Red Tile 2 | Working | M 6.500<br />N 7.250<br />P 4.250<br />Q 3.012
+4014 | T1154 Radio Yellow Tile 1 | Working | Yellow Radio<br />S 444.000<br />T 421.000<br />U 303.000
+4015 | T1154 Radio Yellow Tile 2 | Working | V 300.000<br />W 270.000<br />X 259.000<br />Y 250.000
+4016 | R115 and T1154 Radio Tile | Working | R1155<br />5.123<br />T1154<br />9.456
