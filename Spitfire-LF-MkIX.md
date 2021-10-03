@@ -2,6 +2,18 @@
 ---
 ID | Description  | Status | Output e.g.
 ------------ | ------------- | ------------- | -------------
+3000 | RPM and Boost Tile | In Progress | Eng<br />RPM 3512<br />Boost 0
+3001 | Compass and Directional Gyro Tile | Working | Comp 123<br />Gyro 321
+3002 | Oxygen Tile | Working | Oxy PLT<br />Flow 5k ft<br />Amt.78
+3003 | Channel and Freq Tile | Working | Radio C<br />123.310
+3004 | Altimeter Tile | Working | Altitude<br />810 ft<br />1056 mbar
+3005 | Best Takeoff Power Tile | Working | Takeoff 5<br />RPM 3000<br />Boost 12<br />Alt 305
+3006 | Best Combat Power Tile | Working | Combat 5<br />RPM 3000<br />Boost 18<br />Alt 5.5/16.2
+3007 | Best Nominal Power Tile | Working | Nominal 60<br />RPM 2850<br />Boost 12<br />Alt 9/19
+3008 | Best Cruising Power Tile | Working | Cruse <br />RPM 2650<br />Boost 7<br />Alt 12/20.7
+3009 | Best Climb Power Tile | Working | Climb <br />RPM 2650<br />Boost 7<br />185 mph
+3010 | Gun Sight Solution Tile | Working | Gun Sight<br />Rng 123 ft<br />Base 32 ft<br />BF109
+----- | ----- | ----- | -----
 2000 | Radio Freq | Working | 123.456
 2001 | Radio Channel | Working | A
 2002 | None | N/A | N/A
@@ -18,18 +30,6 @@ ID | Description  | Status | Output e.g.
 2013 | Gun Wingspan | Working | Gun<br />Wingspan<br />32 ft
 2014 | Gun Range | Working | Gun<br />Range<br />190 ft
 2015 | Optimal Target Aircraft Wingspan | Working | Optimal<br />Target<br />BF109
------ | ----- | ----- | -----
-3000 | RPM and Boost Tile | In Progress | Eng<br />RPM 3512<br />Boost 0
-3001 | Compass and Directional Gyro Tile | Working | Comp 123<br />Gyro 321
-3002 | Oxygen Tile | Working | Oxy PLT<br />Flow 5k ft<br />Amt.78
-3003 | Channel and Freq Tile | Working | Radio C<br />123.310
-3004 | Altimeter Tile | Working | Altitude<br />810 ft<br />1056 mbar
-3005 | Best Takeoff Power Tile | Working | Takeoff 5<br />RPM 3000<br />Boost 12<br />Alt 305
-3006 | Best Combat Power Tile | Working | Combat 5<br />RPM 3000<br />Boost 18<br />Alt 5.5/16.2
-3007 | Best Nominal Power Tile | Working | Nominal 60<br />RPM 2850<br />Boost 12<br />Alt 9/19
-3008 | Best Cruising Power Tile | Working | Cruse <br />RPM 2650<br />Boost 7<br />Alt 12/20.7
-3009 | Best Climb Power Tile | Working | Climb <br />RPM 2650<br />Boost 7<br />185 mph
-3010 | Gun Sight Solution Tile | Working | Gun Sight<br />Rng 123 ft<br />Base 32 ft<br />BF109
 
 ## Media
 ---
