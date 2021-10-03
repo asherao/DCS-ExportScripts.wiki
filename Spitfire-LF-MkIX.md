@@ -13,6 +13,7 @@ ID | Description  | Status | Output e.g.
 3008 | Best Cruising Power Tile | Working | Cruse <br />RPM 2650<br />Boost 7<br />Alt 12/20.7
 3009 | Best Climb Power Tile | Working | Climb <br />RPM 2650<br />Boost 7<br />185 mph
 3010 | Gun Sight Solution Tile | Working | Gun Sight<br />Rng 123 ft<br />Base 32 ft<br />BF109
+3011 | Trim Tile | Working | TRIM<br />ELVTR TRM 15% D<br />RDR TRM 30% P
 ----- | ----- | ----- | -----
 2000 | Radio Freq | Working | 123.456
 2001 | Radio Channel | Working | A
@@ -30,6 +31,8 @@ ID | Description  | Status | Output e.g.
 2013 | Gun Wingspan | Working | Gun<br />Wingspan<br />32 ft
 2014 | Gun Range | Working | Gun<br />Range<br />190 ft
 2015 | Optimal Target Aircraft Wingspan | Working | Optimal<br />Target<br />BF109
+2018 | Elevator Trim Readout | Working | ELVTR TRM<br />15% Down
+2019 | Rudder Trim Readout | Working | RDR TRM<br />30% PORT
 
 ## Media
 ---
