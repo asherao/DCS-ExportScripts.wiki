@@ -19,6 +19,12 @@ ID | Description  | Status | Output e.g.
 4014 | T1154 Radio Yellow Tile 1 | Working | Yellow Radio<br />S 444.000<br />T 421.000<br />U 303.000
 4015 | T1154 Radio Yellow Tile 2 | Working | V 300.000<br />W 270.000<br />X 259.000<br />Y 250.000
 4016 | R115 and T1154 Radio Tile | Working | R1155<br />5.123<br />T1154<br />9.456
+4017 | Air Temperature Tile | Working | Air Temp<br />25 C
+4018 | Navigation Tile 1 | Working | HDG 056<br />PNT 1 005<br />PNT 2 245<br />
+4019 | Altimeter Dial Tile | Working | Altitude<br />1,234 ft<br />950 mbar<br />
+4020 | Instruments Tile | Working | Instruments<br />250 mph<br />1,234 ft<br />-2500 fpm
+4021 | Trim Tile | Working | TRIM<br />ELV 10% D<br />RUD 15% S<br />AIL 10% L
+4022 | BombBay, Gear, Flap Tile | In Progress| External<br />Gear is Down<br />Flaps 25<br />BBay Closed
 ----- | ----- | ----- | -----
 3000 | Eng Left RPM | Working | 1234
 3001 | Eng Left Boost | Working | -5
@@ -47,6 +53,21 @@ ID | Description  | Status | Output e.g.
 3024 | T1154 Transmitter Freq | Working | 9.456
 3025 | Pilot Radio Freq | Working | 123.450
 3026 | Pilot Radio Button | Working | A
+3027 | Air Temperature | Working | 25
+3028 | Compass Dial Readout | Working | 059
+3029 | Compass Dial Needle 1 Readout | Working | 005
+3030 | Compass Dial Needle 2 Readout | Working | 236
+3031 | Altimeter Readout | Working | Altimeter<br />1,234 ft
+3032 | Pressure Readout | Working | Pressure<br />950 bmar
+3033 | Airspeed Readout | Working | Airspeed<br />250 mph
+3034 | Vertical Speed Readout | Working | VS<br />2,000 fpm
+3033 | Airspeed Readout | Working | Airspeed<br />250 mph
+3035 | Elevator Trim Readout | Working | ELV TRM<br />10% UP
+3036 | Rudder Trim Readout | Working | RUD TRM<br />15% PORT
+3037 | Aileron Trim Readout | Working | AIL TRM<br />2% Right
+3038 | (is) Gear Up | In Progress | 1 if up, 0 if not
+3039 | (is) Gear Down | In Progress | 1 if down, 0 if not
+3040 | Flap Indicator | Working | 45
 
 ## Media
 ---
