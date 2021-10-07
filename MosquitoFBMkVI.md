@@ -61,7 +61,6 @@ ID | Description  | Status | Output e.g.
 3032 | Pressure Readout | Working | Pressure<br />950 bmar
 3033 | Airspeed Readout | Working | Airspeed<br />250 mph
 3034 | Vertical Speed Readout | Working | VS<br />2,000 fpm
-3033 | Airspeed Readout | Working | Airspeed<br />250 mph
 3035 | Elevator Trim Readout | Working | ELV TRM<br />10% UP
 3036 | Rudder Trim Readout | Working | RUD TRM<br />15% PORT
 3037 | Aileron Trim Readout | Working | AIL TRM<br />2% Right
