@@ -8,7 +8,7 @@ ID | Description  | Status | Output e.g.
 4003 | Engine Instruments Right Tile 2 | Working| Oil T 89<br />Oil P 75<br />Rad T 99
 4004 | Gun Sight Solution Tile | Working | Gun Sight<br />Rng 321 YA<br />Base 32 ft<br />BF109
 4005 | Fuel Inner Tanks Tile | Working | Fuel Inner<br />PORT 15<br />STBD 16<br />Total 31
-4006 | Fuel Center Tanks Tile | Working | Fuel Center<br />No10 4<br />No12 5<br />Total 9
+4006 | Fuel Center Tanks Tile | Working | Fuel Center<br />№10 4<br />№12 5<br />Total 9
 4007 | Fuel Outer Tanks Tile | Working | Fuel Outer<br />Port 25<br />STBD 26<br />Total 51
 4008 | Fuel Total Tanks Tile | Working | Fuel Tot 150<br />Inner 100<br />Center 10<br />Outer 40
 4009 | Pilot Radio Tile | Working | Radio A<br />123.450
@@ -19,7 +19,7 @@ ID | Description  | Status | Output e.g.
 4014 | T1154 Radio Yellow Tile 1 | Working | Yellow Radio<br />S 444.000<br />T 421.000<br />U 303.000
 4015 | T1154 Radio Yellow Tile 2 | Working | V 300.000<br />W 270.000<br />X 259.000<br />Y 250.000
 4016 | R115 and T1154 Radio Tile | Working | R1155<br />5.123<br />T1154<br />9.456
-4017 | Air Temperature Tile | Working | Air Temp<br />25 C
+4017 | Air Temperature Tile | Working | Air Temp<br />25°C
 4018 | Navigation Tile 1 | Working | HDG 056<br />PNT 1 005<br />PNT 2 245<br />
 4019 | Altimeter Dial Tile | Working | Altitude<br />1,234 ft<br />950 mbar<br />
 4020 | Instruments Tile | Working | Instruments<br />250 mph<br />1,234 ft<br />-2500 fpm
