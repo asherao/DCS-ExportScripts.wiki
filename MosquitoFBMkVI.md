@@ -36,8 +36,8 @@ ID | Description  | Status | Output e.g.
 4031 | Max Range Climb Tile | Working | Max Range CLB<br />RPM 2650<br />Boost +7<br />Low Gear<br />150 kts
 4032 | Best Cruise Tile | Working | Best Cruise<br />RPM Min<br />Boost +7<br />AUTO Gear<br />200 kts
 4033 | Approach Speed Tile (Changes to glide at Idle) | Working | Landing 17k<br />FLAP DOWN<br />125 mph<br />FLAP UP<br />140mph
-4034 | Max Speed Tile 1 | Working | Slick 370 kts<br />Tanks 330 kts<br />R.P. 350 kts<br />Ext. 305 kts
-4035 | Max Speed Tile 2 | Working | BBay 305 kts<br />Gear 155 kts<br />F25° 175 kts<br />FDWN 130 kts
+4034 | Max Speeds Tile 1 | Working | Slick 370 kts<br />Tanks 330 kts<br />R.P. 350 kts<br />Ext. 305 kts
+4035 | Max Speeds Tile 2 | Working | BBay 305 kts<br />Gear 155 kts<br />F25° 175 kts<br />FDWN 130 kts
 ----- | ----- | ----- | -----
 3000 | Eng Left RPM | Working | 1234
 3001 | Eng Left Boost | Working | -5
