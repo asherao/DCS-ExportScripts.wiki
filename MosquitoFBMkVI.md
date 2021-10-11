@@ -25,6 +25,19 @@ ID | Description  | Status | Output e.g.
 4020 | Instruments Tile | Working | Instruments<br />250 mph<br />1,234 ft<br />-2500 fpm
 4021 | Trim Tile | Working | TRIM<br />ELV 10% D<br />RUD 15% S<br />AIL 10% L
 4022 | BombBay, Gear, Flap Tile | In Progress| External<br />Gear is Down<br />Flaps 25<br />BBay Closed
+4023 | Pilot Oxygen Tile | Working | Oxy Pilot<br />Flow 0k ft<br />Amt. 100
+4024 | Copilot Oxygen Tile | Working | Oxy Copilot<br />Flow 35k ft<br />Amt. 78
+4025 | Oxygen Tile | Working | P Flow 0k ft<br />P Amt. 100<br />CP Flow 0k ft<br />CP Amt. 100
+4026 | Takeoff Power Tile | Working | Takeoff 5<br />RPM 3000<br />Boost +12
+4027 | Intermediate Power Tile | Working | Inter. 60<br />RPM 2850<br />Boost +9<br />Rad 125°C<br />Oil 90°C
+4028 | Max Continous Power Tile | Working | Max Cont.<br />RPM 2650<br />Boost +7<br />Rad 105°C<br />Oil 90°C
+4029 | Emergency Power Tile | Working | Emergency 5<br />RPM 3000<br />Boost +25<br />Rad 125°C<br />Oil 105°C
+4030 | Max Rate Climb Tile | Working | Max Rate CLB<br />RPM 2850<br />Boost +9<br />Low Gear<br />150 kts
+4031 | Max Range Climb Tile | Working | Max Range CLB<br />RPM 2650<br />Boost +7<br />Low Gear<br />150 kts
+4032 | Best Cruise Tile | Working | Best Cruise<br />RPM Min<br />Boost +7<br />AUTO Gear<br />200 kts
+4033 | Approach Speed Tile (Changes to glide at Idle) | Working | Landing 17k<br />FLAP DOWN<br />125 mph<br />FLAP UP<br />140mph
+4034 | Max Speed Tile 1 | Working | Slick 370 kts<br />Tanks 330 kts<br />R.P. 350 kts<br />Ext. 305 kts
+4035 | Max Speed Tile 2 | Working | BBay 305 kts<br />Gear 155 kts<br />F25° 175 kts<br />FDWN 130 kts
 ----- | ----- | ----- | -----
 3000 | Eng Left RPM | Working | 1234
 3001 | Eng Left Boost | Working | -5
@@ -67,7 +80,17 @@ ID | Description  | Status | Output e.g.
 3038 | (is) Gear Up | In Progress | 1 if up, 0 if not
 3039 | (is) Gear Down | In Progress | 1 if down, 0 if not
 3040 | Flap Indicator | Working | 45
-
+3041 | Pilot Oxygen Flow Rate | Working | 15
+3042 | (is) Pilot Oxygen Flow Emergency | Working | 0 = no, 1 = yes
+3043 | Pilot Oxygen Supply | Working | 98
+3044 | (is) Pilot Oxygen Supply Red Zone | Working | 0 = no, 1 = yes
+3045 | Copilot Oxygen Flow Rate | Working | 15
+3046 | (is) Copilot Oxygen Flow Emergency | Working | 0 = no, 1 = yes
+3047 | Copilot Oxygen Supply | Working | 98
+3048 | (is) Copilot Oxygen Supply Red Zone | Working | 0 = no, 1 = yes
+3049 | (is) Pilot Oxygen Emergency | Working | 1 if any pilot oxygen dial is emergency. 0 otherwise.
+3050 | (is) Copilot Oxygen Emergency | Working | 1 if any copilot oxygen dial is emergency. 0 otherwise.
+3051 | (is) Either Oxygen Emergency | Working | 1 if any oxygen dial is emergency. 0 otherwise.
 ## Media
 ---
 
