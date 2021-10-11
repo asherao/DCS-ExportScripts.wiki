@@ -94,4 +94,8 @@ ID | Description  | Status | Output e.g.
 ## Media
 ---
 
-![](https://cdn.discordapp.com/attachments/894076351139708929/894076429770297354/2021-10-03_13_19_25-Window.jpg)
+![](https://i.imgur.com/5fMsyyS.png)
+
+![](https://i.imgur.com/yxUKtge.png)
+
+
