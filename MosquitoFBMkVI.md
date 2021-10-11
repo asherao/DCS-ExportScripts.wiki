@@ -38,6 +38,7 @@ ID | Description  | Status | Output e.g.
 4033 | Approach Speed Tile (Changes to glide at Idle) | Working | Landing 17k<br />FLAP DOWN<br />125 mph<br />FLAP UP<br />140mph
 4034 | Max Speeds Tile 1 | Working | Slick 370 kts<br />Tanks 330 kts<br />R.P. 350 kts<br />Ext. 305 kts
 4035 | Max Speeds Tile 2 | Working | BBay 305 kts<br />Gear 155 kts<br />F25° 175 kts<br />FDWN 130 kts
+4036 | Stall Speeds Tile | Working | Stall Speeds<br />Ret. 105 kts<br />Ext. 100 kts<br />App. 95 kts
 ----- | ----- | ----- | -----
 3000 | Eng Left RPM | Working | 1234
 3001 | Eng Left Boost | Working | -5
@@ -91,11 +92,10 @@ ID | Description  | Status | Output e.g.
 3049 | (is) Pilot Oxygen Emergency | Working | 1 if any pilot oxygen dial is emergency. 0 otherwise.
 3050 | (is) Copilot Oxygen Emergency | Working | 1 if any copilot oxygen dial is emergency. 0 otherwise.
 3051 | (is) Either Oxygen Emergency | Working | 1 if any oxygen dial is emergency. 0 otherwise.
+3052 | (is) Aircraft Stall | Working | 1 below 105 kts. 0 otherwise.
 ## Media
 ---
 
 ![](https://i.imgur.com/5fMsyyS.png)
 
-![](https://i.imgur.com/yxUKtge.png)
-
-
+![](https://i.imgur.com/yPNbPhI.png)
