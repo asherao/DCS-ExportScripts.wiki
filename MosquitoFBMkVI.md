@@ -2,15 +2,15 @@
 ---
 ID | Description  | Status | Output e.g.
 ------------ | ------------- | ------------- | -------------
-4000 | Engine Instruments Left Tile 1 | Working | ENG L<br />RPM 1234<br />Boost 14
-4001 | Engine Instruments Left Tile 2 | Working| Oil T 89<br />Oil P 75<br />Rad T 99
-4002 | Engine Instruments Right Tile 1 | Working| ENG R<br />RPM 1234<br />Boost 14
-4003 | Engine Instruments Right Tile 2 | Working| Oil T 89<br />Oil P 75<br />Rad T 99
+4000 | Engine Instruments Left Tile 1 | Working | ENG L<br />RPM 1,234<br />Boost 14
+4001 | Engine Instruments Left Tile 2 | Working| Oil T 89°C<br />Oil P 75<br />Rad T 99°C
+4002 | Engine Instruments Right Tile 1 | Working| ENG R<br />RPM 1,234<br />Boost 14
+4003 | Engine Instruments Right Tile 2 | Working| Oil T 89°C<br />Oil P 75<br />Rad T 99°C
 4004 | Gun Sight Solution Tile | Working | Gun Sight<br />Rng 321 YA<br />Base 32 ft<br />BF109
 4005 | Fuel Inner Tanks Tile | Working | Fuel Inner<br />PORT 15<br />STBD 16<br />Total 31
 4006 | Fuel Center Tanks Tile | Working | Fuel Center<br />№10 4<br />№12 5<br />Total 9
 4007 | Fuel Outer Tanks Tile | Working | Fuel Outer<br />Port 25<br />STBD 26<br />Total 51
-4008 | Fuel Total Tanks Tile | Working | Fuel Tot 150<br />Inner 100<br />Center 10<br />Outer 40
+4008 | Fuel Total Tanks Tile | Working | Inner 100<br />Center 10<br />Outer 40<br />Fuel Tot 150
 4009 | Pilot Radio Tile | Working | Radio A<br />123.450
 4010 | T1154 Radio Blue Tile 1 | Working | Blue Radio<br />A 9.255<br />B 8.000<br />C 7.710
 4011 | T1154 Radio Blue Tile 2 | Working | D 6.805<br />E 5.595<br />F 5.850<br />G 5.700
@@ -28,17 +28,17 @@ ID | Description  | Status | Output e.g.
 4023 | Pilot Oxygen Tile | Working | Oxy Pilot<br />Flow 0k ft<br />Amt. 100
 4024 | Copilot Oxygen Tile | Working | Oxy Copilot<br />Flow 35k ft<br />Amt. 78
 4025 | Oxygen Tile | Working | P Flow 0k ft<br />P Amt. 100<br />CP Flow 0k ft<br />CP Amt. 100
-4026 | Takeoff Power Tile | Working | Takeoff 5<br />RPM 3000<br />Boost +12
-4027 | Intermediate Power Tile | Working | Inter. 60<br />RPM 2850<br />Boost +9<br />Rad 125°C<br />Oil 90°C
-4028 | Max Continous Power Tile | Working | Max Cont.<br />RPM 2650<br />Boost +7<br />Rad 105°C<br />Oil 90°C
-4029 | Emergency Power Tile | Working | Emergency 5<br />RPM 3000<br />Boost +25<br />Rad 125°C<br />Oil 105°C
-4030 | Max Rate Climb Tile | Working | Max Rate CLB<br />RPM 2850<br />Boost +9<br />Low Gear<br />150 kts
-4031 | Max Range Climb Tile | Working | Max Range CLB<br />RPM 2650<br />Boost +7<br />Low Gear<br />150 kts
-4032 | Best Cruise Tile | Working | Best Cruise<br />RPM Min<br />Boost +7<br />AUTO Gear<br />200 kts
+4026 | Takeoff Power Tile | Working | Takeoff 5<br />RPM 3,000<br />Boost +12
+4027 | Intermediate Power Tile | Working | Inter. 60<br />RPM 2,850<br />Boost +9<br />Rad 125°C<br />Oil 90°C
+4028 | Max Continous Power Tile | Working | Max Cont.<br />RPM 2,650<br />Boost +7<br />Rad 105°C<br />Oil 90°C
+4029 | Emergency Power Tile | Working | Emergency 5<br />RPM 3,000<br />Boost +25<br />Rad 125°C<br />Oil 105°C
+4030 | Max Rate Climb Tile | Working | Max Rate CLB<br />RPM 2,850<br />Boost +9<br />Low Gear<br />150 mph
+4031 | Max Range Climb Tile | Working | Max Range CLB<br />RPM 2,650<br />Boost +7<br />Low Gear<br />150 mph
+4032 | Best Cruise Tile | Working | Best Cruise<br />RPM Min<br />Boost +7<br />AUTO Gear<br />200 mph
 4033 | Approach Speed Tile (Changes to glide at Idle) | Working | Landing 17k<br />FLAP DOWN<br />125 mph<br />FLAP UP<br />140mph
-4034 | Max Speeds Tile 1 | Working | Slick 370 kts<br />Tanks 330 kts<br />R.P. 350 kts<br />Ext. 305 kts
-4035 | Max Speeds Tile 2 | Working | BBay 305 kts<br />Gear 155 kts<br />F25° 175 kts<br />FDWN 130 kts
-4036 | Stall Speeds Tile | Working | Stall Speeds<br />Ret. 105 kts<br />Ext. 100 kts<br />App. 95 kts
+4034 | Max Speeds Tile 1 | Working | Slick 370 mph<br />Tanks 330 mph<br />R.P. 350 mph<br />Ext. 305 mph
+4035 | Max Speeds Tile 2 | Working | BBay 305 mph<br />Gear 155 mph<br />F25° 175 mph<br />FDWN 130 mph
+4036 | Stall Speeds Tile | Working | Stall Speeds<br />Ret. 105 mph<br />Ext. 100 mph<br />App. 95 mph
 ----- | ----- | ----- | -----
 3000 | Eng Left RPM | Working | 1234
 3001 | Eng Left Boost | Working | -5
