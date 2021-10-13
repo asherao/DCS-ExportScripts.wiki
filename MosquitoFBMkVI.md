@@ -22,7 +22,7 @@ ID | Description  | Status | Output e.g.
 4017 | Air Temperature Tile | Working | Air Temp<br />25°C
 4018 | Navigation Tile 1 | Working | HDG 056<br />PNT 1 005<br />PNT 2 245<br />
 4019 | Altimeter Dial Tile | Working | Altitude<br />1,234 ft<br />950 mbar<br />
-4020 | Instruments Tile | Working | Instruments<br />250 mph<br />1,234 ft<br />-2500 fpm
+4020 | Instruments Tile | Working | Instruments<br />250 mph<br />1,234 ft<br />-2,500 fpm
 4021 | Trim Tile | Working | TRIM<br />ELV 10% D<br />RUD 15% S<br />AIL 10% L
 4022 | BombBay, Gear, Flap Tile | In Progress| External<br />Gear is Down<br />Flaps 25<br />BBay Closed
 4023 | Pilot Oxygen Tile | Working | Oxy Pilot<br />Flow 0k ft<br />Amt. 100
