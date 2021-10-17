@@ -26,3 +26,12 @@ ID | Description  | Status | Output e.g.
 3024 | Flare Count | Working | FLARE<br />35
 3025 | Chaff Count | Working | CHAFF<br />54
 3030 | VRS Detection | Working | 1 or 0 (1 if VSI is < -3 AND airspeed < 100km/h)
+3031 | R-863 Radio | Working | R-863<br />CH 1<br />123.456
+3032 | JARDO Radio | Working | Jardo1<br />17025.5
+3033 | R-828 Radio | Working | R-828<br />CH 2<br />234.500
+3034 | R-852 Radio | Working | R-852<br />CH 3<br />345.400
+
+## Media
+---
+
+![](https://i.imgur.com/WmGofhO.png)
