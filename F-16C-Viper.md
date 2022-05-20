@@ -57,4 +57,4 @@ ID | Description  | Status | Output e.g.
 
 <img src="https://github.com/asherao/DCS-ExportScripts/blob/master/docu/Pics/F-16C/F16Media02.jpg">  
 
-<br />F16 ECM Demo profile is in DCS-ExportScripts/docu/StreamDeck Examples/.
+<br />F16 ECM Demo profile is in [DCS-ExportScripts/docu/StreamDeck Examples/](https://github.com/asherao/DCS-ExportScripts/tree/master/docu/StreamDeck%20Examples).
