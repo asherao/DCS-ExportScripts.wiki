@@ -54,3 +54,7 @@ function format_int(number) --https://stackoverflow.com/questions/10989788/forma
 	return minus .. int:reverse():gsub("^,", "") .. fraction
 end
 ```
+
+Degree Symbol °
+
+Delta Symbol Δ
