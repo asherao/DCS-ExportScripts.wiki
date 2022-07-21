@@ -1,4 +1,4 @@
-## How to use the F1 with DCS-Interface
+## How to use the Mirage F1 with DCS-Interface
 ---
 ###### Example for making a Fuselage bombs pushbutton
 1. Launch Stream Deck
