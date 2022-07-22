@@ -27,6 +27,7 @@
 <img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/abf9c97eb44c3cdc3d2a225ac459096402617146/docu/Pics/Mirage%20F1/MF1_pic03.jpg">  
 <img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/abf9c97eb44c3cdc3d2a225ac459096402617146/docu/Pics/Mirage%20F1/MF1_pic04.jpg"> 
 <img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/abf9c97eb44c3cdc3d2a225ac459096402617146/docu/Pics/Mirage%20F1/MF1_pic05.jpg">  
+<img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/d826255e9bc99e9609c09f1ecb2e05b99b270d76/docu/Pics/Mirage%20F1/MF1_pic06.jpg">
 
 ## Stream Deck IDs
 
