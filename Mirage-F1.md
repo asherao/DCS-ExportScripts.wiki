@@ -45,9 +45,9 @@
  8008 | QFE Calc                          | Done             | QFE Calc<br/>Tgt 1013<br/>Alt 1013<br/>Tgt 0ft
  8009 | QFE Calc                          | Done             | mRad 000<br/>Baro 1013<br/>Tgt 1013
  8010 | Timer and Clock                   | Done             | Time<br/>C 06h00<br/>T 00m25
- 8011 | UHF Channel                       | Done             | UHF<br/>CH 2
- 8012 | V/UHF Channel                     | Done             | V/UHF<br/>CH 5
- 8013 | Radio Channels                    | Done             | V/UHF< CH 5<br/>UHF CH 2
+ 8011 | UHF Channel and Freq                       | Done             | UHF<br/>CH 2<br/>245.000
+ 8012 | V/UHF Channel and Freq| Done             | V/UHF<br/>CH M<br/>127.500
+ 8013 | Radio Channels and Freqs| Done             | V/UHF (8)<br/>127.500<br/>UHF (1)<br/>245.000
  8014 | Chaff Amount                      | Done             | 30<br/>Chaff
  8015 | Flare Amount                      | Done             | 14<br/>Flare
  8016 | Countermeasure<br/>Amounts        | Done             | C 30<br/>F 14
@@ -84,7 +84,7 @@
  8047 | Depression Table<br/>Knots        | Done             | Kts<br/>320ft
  8048 | Depression Table<br/>Weapon       | Done             | MATRA<br/>F4
  8049 | Animated FLow Indicator Helper    | Proof of Concept | 1 or 0
- 8050 | V/UHF Freq                        | Done             | V/UHF<br/>124.475
+ 8050 | Unused                      | Nothing |
  8051 | Parachute Brake Limit             | Done             | Chute<br/>🟡
  8052 | isChuteOverspeed                  | Done             | 0 if below 200kts<br/>1 if below 210kts<br/>2 if above 210kts
  8053 | Oxygen Amount Readout             | Done             | Chute<br/>🟡
@@ -104,3 +104,8 @@
  8067 | Cockpit Pressure Altitude         | Done             | Press<br/>10,500 ft
  8068 | Radar Volume Calculator           | Done             | RDR VOL<br/>NM HI/LO<br/>60 55/-14<br/>30 24/18
  8069 | Radar Angle Calculator            | Done             | RDR ANGLE<br/>5 NM<br/>5000 altΔ<br/>9°
+8070 | Subsonic Climb Schedule<br/>Clean Mil Power          | Done             | SUB CLMB<br/>CLEAN MIL<br/>470/0.92
+8071 | Subsonic Climb Schedule<br/>Clean Max Power           | Done             | SUB CLMB<br/>CLEAN MAX<br/>500/0.95
+8072 | Subsonic Climb Schedule<br/>Fuel Tank Mil Power            | Done             | SUB CLMB<br/>TANK MIL<br/>422/0.84
+8073 | Subsonic Climb Schedule<br/>Fuel Tank Max Power            | Done             | SUB CLMB<br/>TANK MAX<br/>475/0.92
+8074 | Supersonic Climb Schedule           | Done             | SUPER<br/>SUB to 30K<br/>610 to 36K<br/>M1.8 to ALT
