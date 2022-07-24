@@ -109,3 +109,5 @@
 8072 | Subsonic Climb Schedule<br/>Fuel Tank Mil Power            | Done             | SUB CLMB<br/>TANK MIL<br/>422/0.84
 8073 | Subsonic Climb Schedule<br/>Fuel Tank Max Power            | Done             | SUB CLMB<br/>TANK MAX<br/>475/0.92
 8074 | Supersonic Climb Schedule           | Done             | SUPER<br/>SUB to 30K<br/>610 to 36K<br/>M1.8 to ALT
+8075 | Fuel Time Remaining Calculator (unset)          | Done             | Fuel Calc<br/>Set Mrad w/<br/>10s fuel<br/>T - 00m00<br/> Fuel 2252
+8075 | Fuel Time Remaining Calculator (set)          | Done             | Fuel Calc<br/>T - 02m51<br/>Rate - 15<br/>Fuel 1911<br/>00h21m13
