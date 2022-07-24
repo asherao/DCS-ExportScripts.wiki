@@ -9,6 +9,9 @@ ID | Description  | Status | Output e.g.
 3004 | CMDS Flare and Chaff Readout | Done | F 60<br />C 30
 3005 | CMDS Long Flare Readout | Done | FLARE<br />60
 3006 | CMDS Long Chaff Readout | Done | CHAFF<br />30
+3007 | Pilot KU Readout | Done | IDENT-<br />█
+3008 | Gunner KU Readout| Done | UTM LA<br/>T/LONG<br/>-38TKM<br/>█31
+
 ----- | ----- | ----- | -----
 8000 | Aircraft Name | Done | AH-64D_BLK_II
 8001 | Player Name | Done | New Callsign
