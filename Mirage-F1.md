@@ -25,7 +25,7 @@
 <img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/abf9c97eb44c3cdc3d2a225ac459096402617146/docu/Pics/Mirage%20F1/MF1_pic01.jpg">  
 <img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/abf9c97eb44c3cdc3d2a225ac459096402617146/docu/Pics/Mirage%20F1/MF1_pic02.jpg"> 
 <img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/abf9c97eb44c3cdc3d2a225ac459096402617146/docu/Pics/Mirage%20F1/MF1_pic03.jpg">  
-<img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/abf9c97eb44c3cdc3d2a225ac459096402617146/docu/Pics/Mirage%20F1/MF1_pic04.jpg"> 
+<img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/850057c10a6ecf3cb84805a3eef7ad1740f91c7d/docu/Pics/Mirage%20F1/MF1_pic04.jpg"> 
 <img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/abf9c97eb44c3cdc3d2a225ac459096402617146/docu/Pics/Mirage%20F1/MF1_pic05.jpg">  
 <img src="https://raw.githubusercontent.com/asherao/DCS-ExportScripts/d826255e9bc99e9609c09f1ecb2e05b99b270d76/docu/Pics/Mirage%20F1/MF1_pic06.jpg">
 <br/>
@@ -113,3 +113,6 @@
 8074 | Supersonic Climb Schedule           | Done             | SUPER<br/>SUB to 30K<br/>610 to 36K<br/>M1.8 to ALT
 8075 | Fuel Time Remaining Calculator (unset)          | Done             | Fuel Calc<br/>Set Mrad w/<br/>10s fuel<br/>T - 00m00<br/> Fuel 2252
 8075 | Fuel Time Remaining Calculator (set)          | Done             | Fuel Calc<br/>T - 02m51<br/>Rate - 15<br/>Fuel 1911<br/>00h21m13
+ 8076 | IFF M1                 | Done             | IFF M1<br/>42
+ 8077 | IFF M3A                 | Done             | IFF M1<br/>4523
+ 8078 | IFF M1 and M3A                 | Done             | IFF<br/>M1 42<br/>M3A 4523
