@@ -116,3 +116,4 @@
  8076 | IFF M1                 | Done             | IFF M1<br/>42
  8077 | IFF M3A                 | Done             | IFF M1<br/>4523
  8078 | IFF M1 and M3A                 | Done             | IFF<br/>M1 42<br/>M3A 4523
+ 8079 | Pressure Converter (Main Altimeter)              | Done             | Pressure<br/>0950 mbar<br/>713 mmhg<br/>28.05 inhg
