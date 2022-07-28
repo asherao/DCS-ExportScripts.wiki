@@ -41,8 +41,8 @@
  8002 | Omnibearing                       | Done             | OMNI<br/>123
  8003 | VOR, ILS, OMNI                    | Done             | VOR_ILS 108.00<br/>TACAN X 09<br/>OMNI 123
  8004 | Engine                            | Done             | 3,050 RPM<br/>383 °C
- 8005 | Fuel Dial                         | WIP              | Fuel (L)<br/>Tot 2,166<br/>G 903<br/>D 904
- 8006 | Fuel Roller                       | Done             | Fuel (L)<br/>Tot 2,166<br/>G 903<br/>D 904
+ 8005 | Fuel Dial                         | Done             | Fuel (L)<br/>Tot 3,816+<br/>G 1,900<br/>D 1,916
+ 8006 | Fuel Roller                       | Done             | Fuel (L)<br/>Tot 4,241<br/>G 1,900<br/>D 1,916
  8007 | Flight Instruments                | Done             | FLT INST<br/>00080 ft<br/>1013 mb<br/>0 fpm
  8008 | QFE Calc                          | Done             | QFE Calc<br/>Tgt 1013<br/>Alt 1013<br/>Tgt 0ft
  8009 | QFE Calc                          | Done             | mRad 000<br/>Baro 1013<br/>Tgt 1013
