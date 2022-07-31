@@ -58,3 +58,8 @@ end
 Degree Symbol °
 
 Delta Symbol Δ
+
+Cockpit Params
+```lua
+return list_cockpit_params()
+```
