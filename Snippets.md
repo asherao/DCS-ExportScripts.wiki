@@ -63,3 +63,25 @@ Cockpit Params
 ```lua
 return list_cockpit_params()
 ```
+Device MetaTable Log Dump
+```lua
+function ExportScript.DeviceMetaTableLogDump(mainPanelDevice)
+	local ltmp1 = 0
+	for ltmp2 = 1, 30, 1 do
+		ltmp1 = GetDevice(ltmp2)
+		ExportScript.Tools.WriteToLog(ltmp2 .. ': ' .. ExportScript.Tools.dump(ltmp1))
+		ExportScript.Tools.WriteToLog(ltmp2 ..' (metatable): '..ExportScript.Tools.dump(getmetatable(ltmp1)))
+	end
+end
+```
+
+ListIndication Log Dump
+```lua
+function ExportScript.ListIndicationLogDump(mainPanelDevice)
+	local ltmp1 = 0
+	for ltmp2 = 0, 30, 1 do
+		ltmp1 = list_indication(ltmp2)
+		ExportScript.Tools.WriteToLog(ltmp2 ..': '..ExportScript.Tools.dump(ltmp1))
+	end
+end
+```
