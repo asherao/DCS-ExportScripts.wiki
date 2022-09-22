@@ -85,3 +85,8 @@ function ExportScript.ListIndicationLogDump(mainPanelDevice)
 	end
 end
 ```
+
+Custom Saved Games Folder
+```
+-w "foldername"
+```
