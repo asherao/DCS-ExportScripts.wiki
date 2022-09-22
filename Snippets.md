@@ -88,5 +88,6 @@ end
 
 Custom Saved Games Folder
 ```
--w "foldername"
+"...\DCS World OpenBeta\bin\DCS.exe" -w DCS.Test
 ```
+Results in the folder called `DCS.Test`
