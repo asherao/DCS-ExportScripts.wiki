@@ -91,3 +91,6 @@ Custom Saved Games Folder
 "...\DCS World OpenBeta\bin\DCS.exe" -w DCS.Test
 ```
 Results in the folder called `DCS.Test`
+
+Enable full debugging with `log.set_output("dcs", "", log.ALL, log.FULL)`
+in `Saved Games\DCS.xxx\Config\autoexec.cfg`
